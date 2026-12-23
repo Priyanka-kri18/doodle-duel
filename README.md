@@ -2,8 +2,6 @@
 
 Can humans and AI understand each other's drawings? Doodle Duel is a browser game that runs two pre-trained neural networks locally, with no remote API calls.
 
-Pair project for CSC1147 Foundations of Artificial Intelligence, Dublin City University, 2026. I designed the game and wrote the code.
-
 **[Play it on Ancient Brain](https://ancientbrain.com/world.php?world=6589279220)** (press Run World)
 
 ![The AI drew a bicycle and DoodleNet guessed it with 88% confidence](images/ai-draws.png)
